@@ -1,1 +1,1 @@
-Welcome to the FullStack wiki!
+Welcome to the Full Stack Project: InstaGalaxy wiki!
